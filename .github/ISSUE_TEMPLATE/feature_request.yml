@@ -1,0 +1,16 @@
+name: Feature or integration request
+description: Suggest a capability, connector, or security check.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or problem does this solve?
+      description: Describe the real-world workflow you want to unlock.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach (optional)
+      description: Any ideas on API, UX, connector capabilities, or rules.

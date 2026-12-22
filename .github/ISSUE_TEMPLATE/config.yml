@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a Question or Share an Idea
+    url: https://github.com/sharablework/platform/discussions
+    about: Start a conversation in GitHub Discussions instead of opening an issue.
+  - name: Sharable Documentation
+    url: https://sharable.work/docs
+    about: Browse plain-English guides, feature reference, and REST/MCP API docs.
+  - name: Report a Security Vulnerability
+    url: https://sharable.work/security
+    about: Please report security issues privately via Security Advisories or security@sharable.work.

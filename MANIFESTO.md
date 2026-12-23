@@ -99,10 +99,7 @@ Software should not be fragile.
 Sharing should not be expensive.  
 Safety should not be slow.
 
-Describe it at 10:00. Share it in Slack at 10:05.
-
-**Build it. Share it.**  
-**Your work, sharable.**
+**Build it. Share it.**
 
 ---
 

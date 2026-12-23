@@ -15,6 +15,7 @@
   <p>
     <a href="https://sharable.work"><img alt="Website" src="https://img.shields.io/badge/sharable.work-a8329b?style=for-the-badge&logoColor=white"/></a>
     <a href="https://app.sharable.work/sign-up"><img alt="Start building free" src="https://img.shields.io/badge/Start_Building_Free-5d2182?style=for-the-badge&logoColor=white"/></a>
+    <a href="https://github.com/sharablework/.github/blob/main/MANIFESTO.md"><img alt="Manifesto" src="https://img.shields.io/badge/Manifesto-ffc45e?style=for-the-badge&logoColor=280f32"/></a>
     <a href="https://sharable.work/docs"><img alt="Docs" src="https://img.shields.io/badge/Docs-2ccdf5?style=for-the-badge&logoColor=280f32"/></a>
     <a href="https://sharable.work/security"><img alt="Security Scanner" src="https://img.shields.io/badge/Security_Scanner-ff5c8a?style=for-the-badge&logoColor=white"/></a>
     <a href="https://x.com/sharablework"><img alt="X @sharablework" src="https://img.shields.io/badge/@sharablework-280f32?style=for-the-badge&logo=x&logoColor=white"/></a>
@@ -24,6 +25,8 @@
 ---
 
 ## What is Sharable?
+
+> **New to Sharable?** Read [**The Sharable Manifesto**](https://github.com/sharablework/.github/blob/main/MANIFESTO.md) (or view it at [sharable.work/manifesto](https://sharable.work/manifesto)) for why we exist, our mission, and what makes Sharable, Sharable.
 
 First-wave AI app builders make it easy to generate a prototype, then hand your team 40,000 lines of fragile code that IT won't approve, teammates can't maintain, and AI agents can't safely operate.
 
